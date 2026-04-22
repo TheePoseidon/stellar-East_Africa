@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecosystem – Stellar East Africa</title>
+  <meta name="description" content="Explore the Stellar East Africa ecosystem — anchors, wallets, exchanges, and DeFi applications." />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="nav-header" id="nav-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <circle cx="18" cy="18" r="18" fill="#000000"/>
+          <path d="M8 18 Q18 6 28 18 Q18 30 8 18Z" fill="#FFC220" opacity="1"/>
+          <circle cx="18" cy="18" r="4" fill="#fff"/>
+        </svg>
+        <span class="nav-logo-text">Stellar <em>East Africa</em></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html#solutions">Solutions</a>
+        <a href="index.html#network">Network</a>
+        <a href="ecosystem.html" class="active">Ecosystem</a>
+        <a href="developers.html">Developers</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="developers.html" class="btn btn-ghost">Dev Docs</a>
+        <a href="developers.html#start" class="btn btn-primary">Start Building</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-tag">Ecosystem</p>
+      <h1>A growing network of<br />builders and institutions</h1>
+      <p class="page-hero-sub">From mobile money anchors to DeFi protocols, the Stellar East Africa ecosystem is expanding rapidly across 8+ countries.</p>
+    </div>
+  </section>
+
+  <!-- ECOSYSTEM FILTER -->
+  <section class="ecosystem-section">
+    <div class="container">
+      <div class="ecosystem-filters" id="eco-filters">
+        <button class="eco-filter active" data-filter="all">All</button>
+        <button class="eco-filter" data-filter="anchor">Anchors</button>
+        <button class="eco-filter" data-filter="wallet">Wallets</button>
+        <button class="eco-filter" data-filter="exchange">Exchanges</button>
+        <button class="eco-filter" data-filter="defi">DeFi</button>
+        <button class="eco-filter" data-filter="infra">Infrastructure</button>
+      </div>
+
+      <div class="ecosystem-grid" id="eco-grid">
+
+        <!-- Anchors -->
+        <div class="eco-card" data-category="anchor">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--blue">KE</div>
+            <span class="eco-badge anchor">Anchor</span>
+          </div>
+          <h4>KenyaStellar Anchor</h4>
+          <p>Kenya Shilling (KES) anchor providing on/off ramps via M-Pesa and major Kenyan banks.</p>
+          <div class="eco-tags">
+            <span>KES</span><span>M-Pesa</span><span>Kenya</span>
+          </div>
+        </div>
+
+        <div class="eco-card" data-category="anchor">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--green">UG</div>
+            <span class="eco-badge anchor">Anchor</span>
+          </div>
+          <h4>UgandaFi Anchor</h4>
+          <p>Uganda Shilling (UGX) anchor connected to MTN MoMo and Airtel Money Uganda.</p>
+          <div class="eco-tags">
+            <span>UGX</span><span>MTN</span><span>Uganda</span>
+          </div>
+        </div>
+
+        <div class="eco-card" data-category="anchor">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--yellow">TZ</div>
+            <span class="eco-badge anchor">Anchor</span>
+          </div>
+          <h4>TanzaniaLink</h4>
+          <p>Tanzania Shilling (TZS) anchor with direct Vodacom M-Pesa Tanzania integration.</p>
+          <div class="eco-tags">
+            <span>TZS</span><span>Vodacom</span><span>Tanzania</span>
+          </div>
+        </div>
+
+        <!-- Wallets -->
+        <div class="eco-card" data-category="wallet">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--purple">AF</div>
+            <span class="eco-badge wallet">Wallet</span>
+          </div>
+          <h4>AfriWallet</h4>
+          <p>Non-custodial mobile wallet for East Africa supporting KES, UGX, TZS, RWF, and USDC.</p>
+          <div class="eco-tags">
+            <span>Mobile</span><span>Multi-currency</span>
+          </div>
+        </div>
+
+        <div class="eco-card" data-category="wallet">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--cyan">LU</div>
+            <span class="eco-badge wallet">Wallet</span>
+          </div>
+          <h4>Lumens Go</h4>
+          <p>Beginner-friendly Stellar wallet with built-in Soroban DApp browser and DEX access.</p>
+          <div class="eco-tags">
+            <span>Web3</span><span>DEX</span><span>Soroban</span>
+          </div>
+        </div>
+
+        <!-- Exchanges -->
+        <div class="eco-card" data-category="exchange">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--orange">SX</div>
+            <span class="eco-badge exchange">Exchange</span>
+          </div>
+          <h4>StellarX Africa</h4>
+          <p>On-chain DEX aggregator providing best-price routing across all Stellar order books.</p>
+          <div class="eco-tags">
+            <span>DEX</span><span>Aggregator</span>
+          </div>
+        </div>
+
+        <!-- DeFi -->
+        <div class="eco-card" data-category="defi">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--teal">CF</div>
+            <span class="eco-badge defi">DeFi</span>
+          </div>
+          <h4>ChamaFi</h4>
+          <p>On-chain rotating savings groups (chamas) built on Soroban smart contracts — programmable, transparent, trustless.</p>
+          <div class="eco-tags">
+            <span>Savings</span><span>Soroban</span><span>Social Finance</span>
+          </div>
+        </div>
+
+        <div class="eco-card" data-category="defi">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--red">HA</div>
+            <span class="eco-badge defi">DeFi</span>
+          </div>
+          <h4>HarvestLend</h4>
+          <p>Decentralized agri-credit protocol using tokenized warehouse receipts as collateral for farmer loans.</p>
+          <div class="eco-tags">
+            <span>Lending</span><span>Agriculture</span><span>Soroban</span>
+          </div>
+        </div>
+
+        <!-- Infrastructure -->
+        <div class="eco-card" data-category="infra">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--dark">HZ</div>
+            <span class="eco-badge infra">Infrastructure</span>
+          </div>
+          <h4>HorizonAfrica</h4>
+          <p>Hosted Horizon API infrastructure with low-latency nodes in Nairobi, Lagos, and Johannesburg.</p>
+          <div class="eco-tags">
+            <span>API</span><span>Nodes</span><span>Africa CDN</span>
+          </div>
+        </div>
+
+        <div class="eco-card" data-category="infra">
+          <div class="eco-card-header">
+            <div class="eco-logo eco-logo--blue">VA</div>
+            <span class="eco-badge infra">Infrastructure</span>
+          </div>
+          <h4>ValidatorKE</h4>
+          <p>Kenyan-operated Stellar validator node ensuring regional network resilience and decentralization.</p>
+          <div class="eco-tags">
+            <span>Validator</span><span>Node</span><span>Kenya</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN ECOSYSTEM -->
+  <section class="join-section">
+    <div class="container join-inner">
+      <div class="join-text">
+        <p class="section-tag">Join the Ecosystem</p>
+        <h2>List your project</h2>
+        <p>Building something on Stellar that serves East Africa? Get listed in our ecosystem directory and connect with users, investors, and partners.</p>
+      </div>
+      <div class="join-actions">
+        <a href="about.html#contact" class="btn btn-primary btn-lg">Submit your project</a>
+        <a href="developers.html#grants" class="btn btn-outline btn-lg">Apply for grants</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="18" fill="#000000"/>
+            <path d="M8 18 Q18 6 28 18 Q18 30 8 18Z" fill="#FFC220" opacity="1"/>
+            <circle cx="18" cy="18" r="4" fill="#fff"/>
+          </svg>
+          <span class="nav-logo-text">Stellar <em>East Africa</em></span>
+        </a>
+        <p class="footer-tagline">Borderless finance for East Africa</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Ecosystem</h5>
+          <a href="#eco-grid">All Projects</a>
+          <a href="#eco-grid">Anchors</a>
+          <a href="#eco-grid">Wallets</a>
+          <a href="#eco-grid">DeFi</a>
+        </div>
+        <div class="footer-col">
+          <h5>Developers</h5>
+          <a href="developers.html">Docs</a>
+          <a href="developers.html#grants">Grants</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About</a>
+          <a href="about.html#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Stellar East Africa. Built on the <a href="https://stellar.org" target="_blank" rel="noopener">Stellar Network</a>.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

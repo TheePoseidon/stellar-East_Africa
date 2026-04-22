@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developers – Stellar East Africa</title>
+  <meta name="description" content="Start building on Stellar East Africa. Access SDKs, APIs, Soroban smart contracts, and developer grants." />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="nav-header" id="nav-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <circle cx="18" cy="18" r="18" fill="#000000"/>
+          <path d="M8 18 Q18 6 28 18 Q18 30 8 18Z" fill="#FFC220" opacity="1"/>
+          <circle cx="18" cy="18" r="4" fill="#fff"/>
+        </svg>
+        <span class="nav-logo-text">Stellar <em>East Africa</em></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html#solutions">Solutions</a>
+        <a href="index.html#network">Network</a>
+        <a href="ecosystem.html">Ecosystem</a>
+        <a href="developers.html" class="active">Developers</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="developers.html" class="btn btn-ghost">Dev Docs</a>
+        <a href="developers.html#start" class="btn btn-primary">Start Building</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero page-hero--dark">
+    <div class="container">
+      <p class="section-tag">Developers</p>
+      <h1>Build the future of finance<br />in East Africa</h1>
+      <p class="page-hero-sub">Open-source tools, extensive documentation, and a global community. Everything you need to build on Stellar.</p>
+      <div class="hero-cta">
+        <a href="#start" class="btn btn-primary btn-lg">Get Started</a>
+        <a href="#sdks" class="btn btn-outline-light btn-lg">View SDKs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICKSTART -->
+  <section class="quickstart-section" id="start">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Quickstart</p>
+        <h2>Up and running in minutes</h2>
+        <p class="section-sub">Create a Stellar account, fund it on testnet, and make your first payment in under 5 minutes.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-number">01</span>
+          <h4>Install the SDK</h4>
+          <div class="code-block">
+            <pre><code>npm install @stellar/stellar-sdk</code></pre>
+          </div>
+          <p>Available for JavaScript, Python, Go, Java, Swift, and more.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">02</span>
+          <h4>Create a keypair</h4>
+          <div class="code-block">
+            <pre><code>const StellarSdk = require('@stellar/stellar-sdk');
+const keypair = StellarSdk.Keypair.random();
+console.log('Public key:', keypair.publicKey());
+console.log('Secret key:', keypair.secret());</code></pre>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-number">03</span>
+          <h4>Fund on Testnet</h4>
+          <div class="code-block">
+            <pre><code>const server = new StellarSdk.Horizon.Server(
+  'https://horizon-testnet.stellar.org'
+);
+await fetch(
+  `https://friendbot.stellar.org?addr=${keypair.publicKey()}`
+);</code></pre>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-number">04</span>
+          <h4>Send a payment</h4>
+          <div class="code-block">
+            <pre><code>const tx = new StellarSdk.TransactionBuilder(account, {
+  fee: StellarSdk.BASE_FEE,
+  networkPassphrase: StellarSdk.Networks.TESTNET,
+})
+.addOperation(StellarSdk.Operation.payment({
+  destination: receiverPublicKey,
+  asset: StellarSdk.Asset.native(),
+  amount: "100",
+}))
+.setTimeout(30)
+.build();</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SDKs -->
+  <section class="sdks-section" id="sdks">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">SDKs</p>
+        <h2>Libraries for every stack</h2>
+      </div>
+      <div class="sdk-grid">
+        <div class="sdk-card">
+          <span class="sdk-icon">🟨</span>
+          <h4>JavaScript / TypeScript</h4>
+          <code>@stellar/stellar-sdk</code>
+          <a href="#" class="sdk-link">View docs →</a>
+        </div>
+        <div class="sdk-card">
+          <span class="sdk-icon">🐍</span>
+          <h4>Python</h4>
+          <code>stellar-sdk</code>
+          <a href="#" class="sdk-link">View docs →</a>
+        </div>
+        <div class="sdk-card">
+          <span class="sdk-icon">🦫</span>
+          <h4>Go</h4>
+          <code>go/txnbuild</code>
+          <a href="#" class="sdk-link">View docs →</a>
+        </div>
+        <div class="sdk-card">
+          <span class="sdk-icon">☕</span>
+          <h4>Java / Kotlin</h4>
+          <code>java-stellar-sdk</code>
+          <a href="#" class="sdk-link">View docs →</a>
+        </div>
+        <div class="sdk-card">
+          <span class="sdk-icon">🦅</span>
+          <h4>Swift (iOS)</h4>
+          <code>stellar-ios-mac-sdk</code>
+          <a href="#" class="sdk-link">View docs →</a>
+        </div>
+        <div class="sdk-card">
+          <span class="sdk-icon">🦀</span>
+          <h4>Rust</h4>
+          <code>rs-stellar-base</code>
+          <a href="#" class="sdk-link">View docs →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORIZON API -->
+  <section class="horizon-section" id="horizon">
+    <div class="container two-col">
+      <div class="two-col-text">
+        <p class="section-tag">Horizon API</p>
+        <h2>RESTful access to the Stellar Network</h2>
+        <p>Horizon is the client-facing API server for the Stellar network. Query accounts, transactions, ledgers, offers, and operations. Available on Testnet and Mainnet.</p>
+        <ul class="feature-list">
+          <li>Query accounts, balances, and transaction history</li>
+          <li>Submit transactions and stream real-time events</li>
+          <li>Order book, DEX trades, and offer management</li>
+          <li>Fee statistics and network analytics</li>
+        </ul>
+        <div class="api-endpoints">
+          <div class="endpoint-badge">GET /accounts/{id}</div>
+          <div class="endpoint-badge">GET /transactions</div>
+          <div class="endpoint-badge">POST /transactions</div>
+          <div class="endpoint-badge">GET /order_book</div>
+        </div>
+      </div>
+      <div class="code-block code-block--large">
+        <div class="code-header">
+          <span class="code-dot red"></span>
+          <span class="code-dot yellow"></span>
+          <span class="code-dot green"></span>
+          <span class="code-title">horizon-example.js</span>
+        </div>
+        <pre><code>const server = new Horizon.Server(
+  'https://horizon.stellar.org'
+);
+
+// Fetch account details
+const account = await server
+  .accounts()
+  .accountId(publicKey)
+  .call();
+
+console.log('Balances:', account.balances);
+
+// Stream incoming payments
+server.payments()
+  .forAccount(publicKey)
+  .stream({
+    onmessage: (payment) => {
+      console.log('Received:', payment.amount,
+        payment.asset_type);
+    }
+  });</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOROBAN -->
+  <section class="soroban-section" id="soroban">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Soroban Smart Contracts</p>
+        <h2>Rust-based smart contracts on Stellar</h2>
+        <p class="section-sub">Soroban is Stellar's purpose-built smart contract platform. Write secure, efficient contracts in Rust and deploy them to the network.</p>
+      </div>
+      <div class="soroban-features">
+        <div class="soroban-card">
+          <h4>🔒 Built-in Security</h4>
+          <p>Rust's memory safety guarantees, combined with Soroban's metered execution, prevent entire classes of vulnerabilities.</p>
+        </div>
+        <div class="soroban-card">
+          <h4>⚡ Predictable Fees</h4>
+          <p>Soroban uses a resource-based fee model. Know your costs before submitting — no gas surprises.</p>
+        </div>
+        <div class="soroban-card">
+          <h4>🌐 East Africa Ready</h4>
+          <p>Build programmable savings circles (chamas), escrow remittances, and microinsurance products natively.</p>
+        </div>
+        <div class="soroban-card">
+          <h4>🛠️ Full Toolchain</h4>
+          <p>CLI, testing framework, local sandbox, and one-command deployment to testnet and mainnet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRANTS -->
+  <section class="grants-section" id="grants">
+    <div class="container grants-inner">
+      <div class="grant-card">
+        <span class="grant-badge">Open Now</span>
+        <h3>Stellar East Africa Developer Grants</h3>
+        <p>We fund open-source projects, tools, and dApps that improve financial access across East Africa. Grants range from $5,000 to $50,000.</p>
+        <ul class="grant-criteria">
+          <li>✓ Addresses a real East African financial need</li>
+          <li>✓ Built on Stellar / Soroban</li>
+          <li>✓ Open-source or community-benefit</li>
+          <li>✓ Has a working prototype or clear technical plan</li>
+        </ul>
+        <a href="about.html#contact" class="btn btn-primary">Apply for a Grant →</a>
+      </div>
+      <div class="grant-card grant-card--dark">
+        <span class="grant-badge grant-badge--light">SCF</span>
+        <h3>Stellar Community Fund</h3>
+        <p>Beyond our regional grants, eligible projects can also apply to the global Stellar Community Fund (SCF) with our endorsement.</p>
+        <a href="https://communityfund.stellar.org" target="_blank" rel="noopener" class="btn btn-outline-light">Learn about SCF →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="18" fill="#000000"/>
+            <path d="M8 18 Q18 6 28 18 Q18 30 8 18Z" fill="#FFC220" opacity="1"/>
+            <circle cx="18" cy="18" r="4" fill="#fff"/>
+          </svg>
+          <span class="nav-logo-text">Stellar <em>East Africa</em></span>
+        </a>
+        <p class="footer-tagline">Borderless finance for East Africa</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Developers</h5>
+          <a href="#start">Quickstart</a>
+          <a href="#sdks">SDKs</a>
+          <a href="#horizon">Horizon API</a>
+          <a href="#soroban">Soroban</a>
+          <a href="#grants">Grants</a>
+        </div>
+        <div class="footer-col">
+          <h5>Products</h5>
+          <a href="index.html#solutions">Payments</a>
+          <a href="index.html#solutions">Tokenization</a>
+          <a href="index.html#solutions">DeFi</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About</a>
+          <a href="ecosystem.html">Ecosystem</a>
+          <a href="about.html#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Stellar East Africa. Built on the <a href="https://stellar.org" target="_blank" rel="noopener">Stellar Network</a>.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
